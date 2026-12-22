@@ -14,7 +14,7 @@ button.alt{background:#fff;color:#0277bd;border:2px solid #29b6f6}
 nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid #b3e5fc;display:flex}nav button{flex:1;background:none;color:#0277bd;border-radius:0;margin:0;font-size:15px}
 .hide{display:none}.msg{background:#f1f8ff;border-radius:12px;padding:10px;margin:8px 0}.lock{text-align:center;font-size:20px;padding:30px}
 </style></head><body>
-<header><div class="logo">🐭</div><h1>حضانة ميكي للغات</h1><div>نزلة عبيد · المنيا · 01204042589</div></header>
+<header><div class="logo">🐭</div><h1>Mickey Nursery</h1><div dir="ltr">MR Sharbel · 01204042589<br>MS Tina · 01210733232<br>InstaPay · 010…</div></header>
 <main>
 <section id="login" class="card"><h2>دخول أولياء الأمور</h2>
 <label>اسم المستخدم</label><input id="u" placeholder="الاسم اللي الإدارة ادتهولك">
@@ -23,10 +23,19 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid 
 <button class="alt" onclick="show('apply')">📝 استمارة تقديم طفل جديد</button>
 <button class="alt" onclick="show('adminLogin')">🔐 دخول الإدارة</button></section>
 
-<section id="apply" class="card hide"><h2>استمارة تقديم طفل</h2>
-<label>اسم الطفل</label><input><label>اسم الأم</label><input><label>اسم الأب</label><input>
-<label>رقم موبايل ولي الأمر</label><input type="tel"><label>تاريخ الميلاد</label><input type="date">
+<section id="apply" class="card hide"><h2>استمارة تقديم طفل 📝</h2>
+<label>صورة الطفل</label><input type="file" accept="image/*">
+<label>اسم الطفل</label><input><label>تاريخ الميلاد</label><input type="date">
+<label>كان في حضانة قبل كده؟</label><select><option>لأ، أول مرة</option><option>أيوه، كان في حضانة</option></select>
+<label>اسم الأب</label><input><label>عنوان الأب</label><input>
+<label>رقم تليفون الأب</label><input type="tel">
+<label>الرقم عليه واتساب؟</label><select><option>أيوه، عليه واتساب ✅</option><option>لأ</option></select>
+<label>اسم الأم</label><input><label>رقم تليفون الأم</label><input type="tel">
+<label>الرقم عليه واتساب؟</label><select><option>أيوه، عليه واتساب ✅</option><option>لأ</option></select>
 <label>القسم</label><select><option>Baby Class</option><option>KG</option><option>KG1</option><option>KG2</option></select>
+<label>صورة شهادة الميلاد</label><input type="file" accept="image/*">
+<label>صورة بطاقة الأب</label><input type="file" accept="image/*">
+<label>محتاج باص؟</label><select><option>أيوه، محتاج باص 🚌</option><option>لأ</option></select>
 <label>العنوان</label><input><label>ملاحظات صحية</label><textarea></textarea>
 <button onclick="alert('تم إرسال الاستمارة للإدارة ✅')">إرسال الاستمارة</button>
 <button class="alt" onclick="show('login')">رجوع</button></section>
